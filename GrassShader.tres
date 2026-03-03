@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b56q273hyd4mh"]
+
+[ext_resource type="Shader" uid="uid://dk2qb2g0uutvi" path="res://GrassV1.gdshader" id="1_7hbo7"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_aqk2v"]
+noise_type = 3
+domain_warp_fractal_lacunarity = 5.58
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_036b0"]
+noise = SubResource("FastNoiseLite_aqk2v")
+seamless = true
+in_3d_space = true
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7hbo7")
+shader_parameter/color = Color(0.4609288, 0.6351859, 0.16760427, 1)
+shader_parameter/color2 = Color(0.35686275, 0.4117647, 0.11372549, 1)
+shader_parameter/wind_color = Color(0.47839695, 0.4624185, 0.45842385, 1)
+shader_parameter/noise = SubResource("NoiseTexture2D_036b0")
+shader_parameter/noise_scale = 20.0
+shader_parameter/clump_intensity = 1.5
+shader_parameter/clump_threshold = 0.4
+shader_parameter/wind_speed = 0.5
+shader_parameter/wind_strength = 0.15
+shader_parameter/wind_turbulence = 1.2

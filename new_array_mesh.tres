@@ -1,0 +1,44 @@
+[gd_resource type="ArrayMesh" format=4 uid="uid://c4wm4f2auw2oo"]
+
+[ext_resource type="Texture2D" uid="uid://d3em248nvuv3o" path="res://AnimeGrass_Demo_Grass_Height3.png" id="1_boxtw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7br23"]
+resource_name = "Ground"
+shading_mode = 0
+albedo_texture = ExtResource("1_boxtw")
+uv1_scale = Vector3(0.5, 0.5, 1)
+uv1_offset = Vector3(0, 0.5, 0)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_cpoo8"]
+_surfaces = [{
+"aabb": AABB(-0.2789147, -0.016267592, -0.087157905, 0.49775344, 0.6075266, 0.40147868),
+"format": 34896613377,
+"index_count": 72,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAADAAAABAAFAAMABgAFAAQABgAHAAUACAAJAAoACAALAAkADAALAAgADAANAAsADgANAAwADgAPAA0AEAARABIAEAATABEAFAATABAAFAAVABMAFgAVABQAFgAXABUAGAAZABoAGAAbABkAHAAbABgAHAAdABsAHgAdABwAHgAfAB0A"),
+"lods": [0.24833101, PackedByteArray("AAABAAIAAAADAAEABAADAAAABAAFAAMABgAFAAQABgAHAAUACAAJAAoACAALAAkADAALAAgADAANAAsADgANAAwADgAPAA0A")],
+"name": "Ground",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("FotNaVWKAAA2cQAAWFYAAM6SNgJ5aAAANlbRZcxtAABAZYe6HroAAM1BMrj9pgAAsTT/////AACMLYb/I/wAALlbKFvvSQAAEXRCAhEgAAAOcIkDJkYAAAliJln+DQAAiTZKoeAxAADFOvGfsQkAAAAAE96/EwAA2gDO3aYLAABvqdlNdTQAAJOf6QADVwAAJ5pVA1k3AAD3sQpKTGYAAILM6Ih8QAAAO9JahuZhAADX/iG8kEoAAP//nrtMUQAARIU/QFAZAADElXcBLzkAAOuHVwH4IwAAEJtwQLU6AABjmCF13xAAAACnQnVDJwAAkrf8pAAAAACEugOlgwQAAA==")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "AnimeGrass_Demo_Plane_001"
+_surfaces = [{
+"aabb": AABB(-0.2789147, -0.016267592, -0.087157905, 0.49775344, 0.6075266, 0.40147868),
+"attribute_data": PackedByteArray("CADUoDQe9v+fA0j+4Cl4o9INI1DgKehRUB4IAPcjYwDwKaSvakP2//gsi/5ETd+xlTWDa0RNAm2BQ+EnR0guKFVN67vqYvb/50/D/kNrz70yVzWCQ2t5g/1i6kgJZytJU2vzxmh99v96bfX+Z4SIyJdzl5ZnhKeXeX2VZtyAzGY="),
+"format": 34896613399,
+"index_count": 72,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAADAAAABAAFAAMABgAFAAQABgAHAAUACAAJAAoACAALAAkADAALAAgADAANAAsADgANAAwADgAPAA0AEAARABIAEAATABEAFAATABAAFAAVABMAFgAVABQAFgAXABUAGAAZABoAGAAbABkAHAAbABgAHAAdABsAHgAdABwAHgAfAB0A"),
+"lods": [0.24833101, PackedByteArray("AAABAAIAAAADAAEABAADAAAABAAFAAMABgAFAAQABgAHAAUACAAJAAoACAALAAkADAALAAgADAANAAsADgANAAwADgAPAA0A")],
+"material": SubResource("StandardMaterial3D_7br23"),
+"name": "Ground",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("FotNaVWKyvQ2cQAAWFaa9M6SNgJ5aJr0NlbRZcxt2vRAZYe6Hron9c1BMrj9pi31sTT/////WvWMLYb/I/xb9blbKFvvScPSEXRCAhEgmtIOcIkDJkab0gliJln+DZPSiTZKoeAxC9PFOvGfsQkP0wAAE96/EzbT2gDO3aYLNdNvqdlNdTQ80JOf6QADV13QJ5pVA1k3XND3sQpKTGYl0ILM6Ih8QPLPO9JahuZhCNDX/iG8kErIz///nrtMUcjPRIU/QFAZXsfElXcBLzmNx+uHVwH4I43HEJtwQLU6ZMdjmCF13xA5xwCnQnVDJznHkrf8pAAAG8eEugOlgwQbx8DFgQvXxbAL18WwC7jFcQuUxSkLkMUiC3rF9gp7xfcK8dbkLQzXGi4M1xouFdezLcLWhi2+1oAtptZQLafWUC1dsVCnLrFnpy2xZ6d+sT+nyLEap+axMqcFsvqmBbL8phXC9J6awTGfmsExnwbC+550wsSedcLEnsfCm57Hwpue")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_cpoo8")

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cie74amkbwwac"]
+
+[ext_resource type="Texture2D" uid="uid://cmkflk4pdm1g4" path="res://texture_01.png" id="1_8hkvv"]
+
+[resource]
+shading_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_8hkvv")
+uv1_triplanar = true

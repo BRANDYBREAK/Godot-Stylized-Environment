@@ -1,0 +1,48 @@
+[gd_resource type="VisualShader" format=3 uid="uid://c0tvaigxlwrlv"]
+
+[ext_resource type="Texture2D" uid="uid://dcxbujkpy673v" path="res://GroundTexture.jpg" id="1_mu5wb"]
+[ext_resource type="Texture2D" uid="uid://c3llgege2huds" path="res://TerrainMask.png" id="2_uahtx"]
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_5le5w"]
+expanded_output_ports = [0]
+texture = ExtResource("1_mu5wb")
+texture_type = 1
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_d3xln"]
+expanded_output_ports = [0]
+texture = ExtResource("2_uahtx")
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_w1tss"]
+output_port_for_preview = 0
+input_name = "uv"
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_8okae"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(10, 10, 10)]
+operator = 2
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_kmxx0"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+expanded_output_ports = [0]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_tq6m3"]
+parameter_name = "GrassColor"
+default_value_enabled = true
+default_value = Color(0.25536582, 0.54235077, 0.31711778, 1)
+
+[resource]
+modes/diffuse = 3
+modes/specular = 1
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_5le5w")
+nodes/fragment/2/position = Vector2(-180, 320)
+nodes/fragment/3/node = SubResource("VisualShaderNodeTexture_d3xln")
+nodes/fragment/3/position = Vector2(-200, -380)
+nodes/fragment/4/node = SubResource("VisualShaderNodeInput_w1tss")
+nodes/fragment/4/position = Vector2(-700, 280)
+nodes/fragment/5/node = SubResource("VisualShaderNodeVectorOp_8okae")
+nodes/fragment/5/position = Vector2(-380, 300)
+nodes/fragment/6/node = SubResource("VisualShaderNodeMix_kmxx0")
+nodes/fragment/6/position = Vector2(80, -20)
+nodes/fragment/7/node = SubResource("VisualShaderNodeColorParameter_tq6m3")
+nodes/fragment/7/position = Vector2(-360, 20)
+nodes/fragment/connections = PackedInt32Array(4, 0, 5, 0, 5, 0, 2, 0, 7, 0, 6, 0, 2, 0, 6, 1, 3, 1, 6, 2, 6, 0, 0, 0)
